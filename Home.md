@@ -17,21 +17,33 @@
 
 All you need to begin whith RaPDTool is a **_metegenomic assembly_** and a _**reference database**_ (_-i_ and _-d_ options)
 
-The reference database can be downloaded from
+The reference database can be downloaded from:
 
-              https://figshare.com/ndownloader/files/30851626  (NCBI Prokaryotic type material genomes with standing in nomenclature )
-                    
-              https://figshare.com/ndownloader/files/30863182   (GTDB r202 )
+ NCBI Prokaryotic type material genomes with standing in nomenclature: https://figshare.com/ndownloader/files/30851626
+
+ GTDB r202: https://figshare.com/ndownloader/files/30863182   
+
+
 
 Use one of these databases depending on your goals. NCBI type material contains a more curated but less diverse taxonomic corpus. GTDB proposes an alternative but interesting taxonomy especially for new genomes.
 
 **Dependencies**
 
-Make sure you have _**all dependencies installed and functional**_. The best way to do this is under conda environment, type
+Make sure you have _**all dependencies installed and functional**_. The best way to do this is under conda environment, type:
 
       $  conda install focus metabat2 binning_refiner miComplete mash 
 
-or by installing the dependencies individually
+ or by installing the dependencies individually, whose information can be found on dedicated web sites. Please see more information on:
+
+FOCUS (https://github.com/metageni/FOCUS)
+
+Metabat2 (https://bitbucket.org/berkeleylab/metabat/src/master/) (version tested 2:2.15)
+
+Binning_refiner (https://github.com/songweizhi/Binning_refiner)
+
+miComplete (https://github.com/EricHugo/miComplete)
+
+Mash (https://github.com/marbl/Mash)  
 
 **Software**
 
@@ -46,4 +58,13 @@ Copy the input files (**_assembly_** and **_database_**) to the RaPDTool/ direct
 
      ./rapdtool.py -i INPUT.fasta  -d  DATABASE.msh -r OUTPUT_FOLDER
 
-The first time the software is executed some R and binning refiner dependencies are installed which may take a while. This only happens once.
+The first time the software is executed, some R and binning_refiner dependencies are installed which may take a while. This only happens once.
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+# Output directories and files
+
+The output of RaPDTool produces 8 main directories:  
+![image](https://user-images.githubusercontent.com/42699236/170362263-c54cc87b-4c9a-4fb2-87d0-811433678f7b.png)
+
+The _**fmbm**_ directory contains the log of the RaPDTool execution.
