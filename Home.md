@@ -13,7 +13,7 @@
 
 # Quick Start
 
-**Inputs**
+### **Inputs**
 
 All you need to begin whith RaPDTool is a **_metegenomic assembly_** and a _**reference database**_ (_-i_ and _-d_ options)
 
@@ -27,7 +27,7 @@ The reference database can be downloaded from:
 
 Use one of these databases depending on your goals. NCBI type material contains a more curated but less diverse taxonomic corpus. GTDB proposes an alternative but interesting taxonomy especially for new genomes.
 
-**Dependencies**
+### **Dependencies**
 
 Make sure you have _**all dependencies installed and functional**_. The best way to do this is under conda environment, type:
 
@@ -45,7 +45,7 @@ miComplete (https://github.com/EricHugo/miComplete)
 
 Mash (https://github.com/marbl/Mash)  
 
-**Software**
+### **Software**
 
 Clone this repository to the directory of your choice:
 
@@ -54,7 +54,7 @@ Clone this repository to the directory of your choice:
 Copy the input files (**_assembly_** and **_database_**) to the RaPDTool/ directory and and move into it with the _cd_ command
 
      
-**Once there, run**
+### **Once there, run**
 
      ./rapdtool.py -i INPUT.fasta  -d  DATABASE.msh -r OUTPUT_FOLDER
 
@@ -68,21 +68,29 @@ The output of RaPDTool produces 8 main directories:
 ![image](https://user-images.githubusercontent.com/42699236/170362263-c54cc87b-4c9a-4fb2-87d0-811433678f7b.png)
 
 ***
-The _**fmbm**_ directory contains the log file of the RaPDTool execution (logfmbm.txt). 
+### The _**fmbm**_ directory 
+
+Contains the log file of the RaPDTool execution (logfmbm.txt). 
 
 _**fmbm**_ is a kind of acronym that includes the main operations of the pipeline (Focus/Metabat/Binning_refiner/Mash).
 
 
 ***
-The _**genomadbfmbm**_  directory contains the reference **_database_**  used for running RaPDTool.
+### The _**genomadbfmbm**_  directory 
+
+Contains the reference **_database_**  used for running RaPDTool.
 
 ***
-The _**processedfmbm**_  directory contains the **_assembly_** used for running RaPDTool.
+### The _**processedfmbm**_  directory 
+
+Contains the **_assembly_** used for running RaPDTool.
 
 ***
 ## What about the results?
 
-The directory _**profilesfmbm**_ store the FOCUS taxonomic profile inferred from the inputs (metagenome assembly). You should see 
+### The directory _**profilesfmbm**_ 
+
+Store the FOCUS taxonomic profile inferred from the inputs (metagenome assembly). You should see 
 several files -in tabular format (csv)- reporting relative abundance from Kingdom to Species . FOCUS also ventures to infer Strains, but I would be cautious at that taxonomic level.
 
 
@@ -93,7 +101,7 @@ several files -in tabular format (csv)- reporting relative abundance from Kingdo
 2-The native FOCUS database plays an important role in the accuracy of the profile. The initial launch of FOCUS considered 2,766 reference genomes to build a kmer frecuencies database ( _k_ = 6; _k_ = 7)  . For the implementation of RaPDTool, we have considered 14,553 genomes from the Type Material to give taxonomic certainty to the profiles, while enriching the initial database. The new  _k_ = 6; _k_ = 7 kmer archives for updating FOCUS database will be available soon.
 
 ***
- The directory _**workfmbm**_ contains several relevant subdirectories and files:
+ ### The directory _**workfmbm**_ contains several relevant subdirectories and files:
 
 **binmetabat**/  > Store Metabat2 binning results. The genome composites aggregated from the initial metagenomic assembly
 
@@ -101,6 +109,9 @@ several files -in tabular format (csv)- reporting relative abundance from Kingdo
 
 **outmicomplete**/ > Hugoson et al, 2020 published a paper with a fairly "generous" alternative to estimate quality of assembled microbial genomes (https://doi.org/10.1093/bioinformatics/btz664). Although the gold standard is still CheckM, miComplete is more resource friendly and offers a weighted calculation. 
 
+The result of miComplete is a table with the quality assessment of the refined bins as shown in the image:
+
+![image](https://user-images.githubusercontent.com/42699236/170595733-07b2d370-7ff2-4967-bb97-61254e3a8cf1.png)
 
 
 
