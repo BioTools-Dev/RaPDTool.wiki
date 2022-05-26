@@ -110,8 +110,8 @@ several files -in tabular format (csv)- reporting relative abundance from Kingdo
 **outmicomplete**/ > Hugoson et al, 2020 published a paper with a fairly "generous" alternative to estimate quality of assembled microbial genomes (https://doi.org/10.1093/bioinformatics/btz664). Although the gold standard is still CheckM, miComplete is more resource friendly and offers a weighted calculation. 
 
 The result of miComplete is a table with the quality assessment of the refined bins as shown in the image:
-
-![image](https://user-images.githubusercontent.com/42699236/170595733-07b2d370-7ff2-4967-bb97-61254e3a8cf1.png)
+![image](https://user-images.githubusercontent.com/42699236/170597855-29d5167f-0d58-44b9-8d90-dec24825c868.png) 
+***
 
 
 
