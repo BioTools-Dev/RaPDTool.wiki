@@ -83,7 +83,8 @@ The _**processedfmbm**_  directory contains the **_assembly_** used for running 
 ## What about the results?
 
 The directory _**profilesfmbm**_ store the FOCUS taxonomic profile inferred from the inputs (metagenome assembly). You should see 
-several files in tabular format (csv) from Kingdom to Species. FOCUS also ventures to infer Strains, but I would be cautious at that taxonomic level.
+several files -in tabular format (csv)- reporting relative abundance from Kingdom to Species . FOCUS also ventures to infer Strains, but I would be cautious at that taxonomic level.
+
 
 ### Some points to note with this result:
 
@@ -92,7 +93,15 @@ several files in tabular format (csv) from Kingdom to Species. FOCUS also ventur
 2-The native FOCUS database plays an important role in the accuracy of the profile. The initial launch of FOCUS considered 2,766 reference genomes to build a kmer frecuencies database ( _k_ = 6; _k_ = 7)  . For the implementation of RaPDTool, we have considered 14,553 genomes from the Type Material to give taxonomic certainty to the profiles, while enriching the initial database. The new  _k_ = 6; _k_ = 7 kmer archives for updating FOCUS database will be available soon.
 
 ***
- 
+ The directory _**workfmbm**_ contains several relevant subdirectories and files:
+
+**binmetabat**/  > Store Metabat2 binning results. The genome composites aggregated from the initial metagenomic assembly
+
+**outbinningref**/ > Binning_refiner results. All bins obtained with Metabat2 are "refined" with Binning_refiner to produce a set of probable MAGs
+
+**outmicomplete**/ > Hugoson et al, 2020 published a paper with a fairly "generous" alternative to estimate quality of assembled microbial genomes (https://doi.org/10.1093/bioinformatics/btz664). Although the gold standard is still CheckM, miComplete is more resource friendly and offers a weighted calculation. 
+
+
 
 
 
