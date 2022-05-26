@@ -67,4 +67,34 @@ The first time the software is executed, some R and binning_refiner dependencies
 The output of RaPDTool produces 8 main directories:  
 ![image](https://user-images.githubusercontent.com/42699236/170362263-c54cc87b-4c9a-4fb2-87d0-811433678f7b.png)
 
-The _**fmbm**_ directory contains the log of the RaPDTool execution.
+***
+The _**fmbm**_ directory contains the log file of the RaPDTool execution (logfmbm.txt). 
+
+_**fmbm**_ is a kind of acronym that includes the main operations of the pipeline (Focus/Metabat/Binning_refiner/Mash).
+
+
+***
+The _**genomadbfmbm**_  directory contains the reference **_database_**  used for running RaPDTool.
+
+***
+The _**processedfmbm**_  directory contains the **_assembly_** used for running RaPDTool.
+
+***
+## What about the results?
+
+The directory _**profilesfmbm**_ store the FOCUS taxonomic profile inferred from the inputs (metagenome assembly). You should see 
+several files in tabular format (csv) from Kingdom to Species. FOCUS also ventures to infer Strains, but I would be cautious at that taxonomic level.
+
+### Some points to note with this result:
+
+1-We could assume that the short-reads contain a "genomic space" more representative of the community, than that contained in the assembly; the assembly _per se_ supposes a loss of taxonomic information. Assembled contigs profiling only represents an approximation of taxonomic composition at the genomic level, so be cautious with the interpretations.
+
+2-The native FOCUS database plays an important role in the accuracy of the profile. The initial launch of FOCUS considered 2,766 reference genomes to build a kmer frecuencies database ( _k_ = 6; _k_ = 7)  . For the implementation of RaPDTool, we have considered 14,553 genomes from the Type Material to give taxonomic certainty to the profiles, while enriching the initial database. The new  _k_ = 6; _k_ = 7 kmer archives for updating FOCUS database will be available soon.
+
+***
+ 
+
+
+
+
+
