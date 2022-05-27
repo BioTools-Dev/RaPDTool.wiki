@@ -103,7 +103,6 @@ several files -in tabular format (csv)- reporting relative abundance from Kingdo
 ![image](https://user-images.githubusercontent.com/42699236/170603717-eb9f8047-6bfa-4a89-85b2-0fa34c6c7e7e.png)
 
 
-
 ***
  ### The directory _**workfmbm**_ contains several relevant subdirectories and files:
 
@@ -125,6 +124,8 @@ The result of miComplete is a table with the quality assessment of the refined b
 
 The genomic distance in the third column refers to the Mash distance, also defined as mutational distance. You will find more information on the interpretation of these tables in: https://doi.org/10.1186/s13059-016-0997-x. A practical interpretation of this comparison suggests that if two genomic contexts share < 0.05 distance, they are likely to be genomically coherents, and that has implications for the prokaryotic species concept.
 This also means that those contexts with smaller genomic distances will potentially be the closest phylogenetic neighbors to your query; very useful if you want to explore the phylogenetic hypothesis.
+
+Other subdirectories contain the log files of each task
 ***
 
 
