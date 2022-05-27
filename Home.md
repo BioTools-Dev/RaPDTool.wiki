@@ -100,6 +100,10 @@ several files -in tabular format (csv)- reporting relative abundance from Kingdo
 
 2-The native FOCUS database plays an important role in the accuracy of the profile. The initial launch of FOCUS considered 2,766 reference genomes to build a kmer frecuencies database ( _k_ = 6; _k_ = 7)  . For the implementation of RaPDTool, we have considered 14,553 genomes from the Type Material to give taxonomic certainty to the profiles, while enriching the initial database. The new  _k_ = 6; _k_ = 7 kmer archives for updating FOCUS database will be available soon.
 
+![image](https://user-images.githubusercontent.com/42699236/170603717-eb9f8047-6bfa-4a89-85b2-0fa34c6c7e7e.png)
+
+
+
 ***
  ### The directory _**workfmbm**_ contains several relevant subdirectories and files:
 
@@ -115,11 +119,13 @@ The result of miComplete is a table with the quality assessment of the refined b
 
 **outmash**/ > **Full** Mash dist comparison for each bin produced, against the input database. Remember that these databases contain a set of genomes curated as Mash representations or sketches. This indicates that _bin1_ is compared against the ~17,000 records in the database (that's extremely fast with Mash), and the result is a table with 5 columns representing the following:
 
-|query_genome|  Match_in_database|   Genomic_Distance |  p_value| Shared_Hashes|
+|Query_genome|  Match_in_database|   Genomic_Distance |  p_value| Shared_Hashes|
 |-------------|-------------------|-------------------|----------|---------------| 
-  |Bin1.fna | GCA_Reference.fna |      0.0222766 |         0   |    471/1000|
+  |Bin1.fna | GCA_Reference.fna |      0.0327655 |         0   |    471/1000|
 
 The genomic distance in the third column refers to the Mash distance, also defined as mutational distance. You will find more information on the interpretation of these tables in: https://doi.org/10.1186/s13059-016-0997-x. A practical interpretation of this comparison suggests that if two genomic contexts share < 0.05 distance, they are likely to be genomically coherents, and that has implications for the prokaryotic species concept.
+***
+
 
 
 
