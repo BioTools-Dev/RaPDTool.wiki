@@ -104,7 +104,9 @@ several files -in tabular format (csv)- reporting relative abundance from Kingdo
 
 
 ***
- ### The directory _**workfmbm**_ contains several relevant subdirectories and files:
+ ### The directory _**workfmbm**_ 
+
+Contains several relevant subdirectories and files:
 
 **binmetabat**/  > Store Metabat2 binning results. The genome composites aggregated from the initial metagenomic assembly
 
@@ -127,7 +129,14 @@ This also means that those contexts with smaller genomic distances will potentia
 
 Other subdirectories contain the log files of each task
 ***
+ 
+ ### The directory _**allresultsfmbm_**
 
+Contain the ten closest hits from the Mash paired comparison for each genome. This simplifies the interpretation of the results by limiting the Mash comparison to the ten closest neighbors to the query, which can be useful in phylogenetics and taxonomy. The user can take this list as the basis for a finer comparison by estimating the Overall genome relatedness index (OGRI) like ANI...
+
+![image](https://user-images.githubusercontent.com/42699236/170605001-ef960d28-ca11-48dd-8956-9af6e7f3f2d8.png)
+
+As you can see, they are conveniently sorted from smallest to largest, so that it is easy to establish or rule out probable genomic coherence; and use the elements of the reference in subsequent more refined analyzes.
 
 
 
