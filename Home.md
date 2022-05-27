@@ -113,6 +113,13 @@ The result of miComplete is a table with the quality assessment of the refined b
 ![image](https://user-images.githubusercontent.com/42699236/170597855-29d5167f-0d58-44b9-8d90-dec24825c868.png) 
 ***
 
+**outmash**/ > **Full** Mash dist comparison for each bin produced, against the input database. Remember that these databases contain a set of genomes curated as Mash representations or sketches. This indicates that _bin1_ is compared against the ~17,000 records in the database (that's extremely fast with Mash), and the result is a table with 5 columns representing the following:
+
+|query_genome|  Match_in_database|   Genomic_Distance |  p_value| Shared_Hashes|
+|-------------|-------------------|-------------------|----------|---------------| 
+  |Bin1.fna | GCA_Reference.fna |      0.0222766 |         0   |    471/1000|
+
+The genomic distance in the third column refers to the Mash distance, also defined as mutational distance. You will find more information on the interpretation of these tables in: https://doi.org/10.1186/s13059-016-0997-x. A practical interpretation of this comparison suggests that if two genomic contexts share < 0.05 distance, they are likely to be genomically coherents, and that has implications for the prokaryotic species concept.
 
 
 
